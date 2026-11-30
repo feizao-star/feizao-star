@@ -16,7 +16,7 @@
       <ul>
         <li><b>Name:</b> Feizao</li>
         <li><b>Kinsona:</b> Feizao (KP)</li>
-        <li><b>Pronouns:</b> they/it + neopronouns</li>
+        <li><b>Pronouns:</b> they/it + neopronouns or she/her ❤️</li>
       </ul>
     </td>
   </tr>
@@ -30,10 +30,10 @@
     <td width="55%" align="left" valign="middle">
       <h3>🛁 𝐼𝑛𝑡𝑒𝑟𝑒𝑠𝑡𝑠</h3>
       <ul>
-        <li>🫧 <b>KP</b></li>
-        <li>🐴 <b>Pony Town</b></li>
-        <li>🎨 <b>Art</b></li>
-        <li>✨ <b>General stuff</b></li>
+        <li> <b>KP</b></li>
+        <li> <b>Pony Town</b></li>
+        <li> <b>Art</b></li>
+        <li> <b>General stuff</b></li>
       </ul>
     </td>
     <td width="45%" align="center" valign="middle">
