@@ -1,3 +1,12 @@
+<details>
+  <summary style="color: black; font-family: Georgia, serif; font-size: 20px; cursor: pointer;">
+    <span style="color: #c86d73;">general inf</span>
+  </summary>
+
+  I dont follow back unless you're a friend of a friend i have/i personally have interacted with you, i am VERY open to interaction now that i no longer feel awkward to it anymore. Sorry if im a shitty host i usually dont host. Please dont interact with me if you are a boundary breaker or friends with one. My only dni list is mainly bad actors and basic critera (etc etc)
+</details>
+
+
 <div align="center">
 
 <!-- TOP HEADER -->
@@ -46,6 +55,33 @@
 
 <!-- FOOTER -->
 <hr>
-<p><b>🫧 𝑝𝑟𝑜𝑓𝑖𝑙𝑒 𝑏𝑦 𝐹𝑒𝑖𝑧𝑎𝑜 🫧</b></p>
+<p><b>🫧 more info 🫧</b></p
+
+<details>
+  <summary style="color: black; font-family: Georgia, serif; font-size: 20px; cursor: pointer;">
+    <span style="color: #c86d73;">dni/iwc</span>
+  </summary>
+
+  <details style="margin-left: 20px;">
+    <summary style="color: black; font-family: Georgia, serif; font-size: 18px; cursor: pointer;">
+      <span style="color: #c86d73;">dni</span>
+    </summary>
+
+   Hi again! read please. I will not have proshippers or people who ignore boundaries in my space in the slightest. you are a disgusting human being and i wish the best for you in a path of healing but do not spread it to me. 
+  </details>
+
+  <details style="margin-left: 20px;">
+    <summary style="color: black; font-family: Georgia, serif; font-size: 18px; cursor: pointer;">
+      <span style="color: #c86d73;">iwc</span>
+    </summary>
+
+    Hi this isnt an issue and i could give less of horse radish if you are but do int with some care if you are a void sharing yumeshipper, i dont mind if you are a yumeshipper but i personally have had horrible experiences with void shippers even though i barely even interact in the yumeshipping community so yea!
+    
+  </details>
+
+</details>
 
 </div>
+
+
+So yea, i dont have a spam following acc yet :>
