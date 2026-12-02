@@ -3,7 +3,9 @@
     <span style="color: #c86d73;">general inf</span>
   </summary>
 
-  I dont follow back unless you're a friend of a friend i have/i personally have interacted with you, i am VERY open to interaction now that i no longer feel awkward to it anymore. Sorry if im a shitty host i usually dont host. Please dont interact with me if you are a boundary breaker or friends with one. My only dni list is mainly bad actors and basic critera (etc etc)
+  I LOVE PEOPLE! PLEASE PLEASE PLEASEEEEEEEEEEEEEEE interact if you are a fan of matt martians or steve lacy, do NOT feel afraid of whispering me to chat, though usually i might be afk! might have my feizao skin on if afk or it will say in bio! Im very hyper, even when sad. if i have a dandys world skin on pls dont invite me to dw rps or dw infection rps, i have nothing against other dw cosplayers unless you do smth to actually irritate me or play the game. i dont have a mental disability/not sure if i have one, as i dont go to hospitals. Non issue but im not.. white? im.. african american.. i dont know why i have to clarify that. Uh im a Red and Green from Vs imposter yumeshipper (dbls interact because i could give less of a hell if you like a red and green bean from a fnf mod)
+
+
 </details>
 
 
