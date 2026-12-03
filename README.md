@@ -26,8 +26,10 @@
       <hr>
       <ul>
         <li><b>Name:</b> Feizao</li>
-        <li><b>Kinsona:</b> Feizao (KP)</li>
+        <li><b>Kinsona:</b> Feizao (KP) DBLS int freely</li>
         <li><b>Pronouns:</b> they/it + neopronouns or she/her ❤️</li>
+        <li><b>𝚍𝚎𝚌 25𝚝𝚑 𝚖𝚢 𝚋𝚍𝚊𝚢</li>
+        <li><b>𝚚𝚞𝚎𝚜𝚝𝚒𝚘𝚗𝚒𝚗𝚐</li>
       </ul>
     </td>
   </tr>
@@ -45,6 +47,8 @@
         <li> <b>Pony Town</b></li>
         <li> <b>Art</b></li>
         <li> <b>General stuff</b></li>
+        <li> <b>Crk</b></li>
+        <li> <b>Gori cuddly carnage</b></li>
       </ul>
     </td>
     <td width="45%" align="center" valign="middle">
@@ -80,10 +84,4 @@
     Hi this isnt an issue and i could give less of horse radish if you are but do int with some care if you are a void sharing yumeshipper, i dont mind if you are a yumeshipper but i personally have had horrible experiences with void shippers even though i barely even interact in the yumeshipping community so yea!
     
   </details>
-
-</details>
-
 </div>
-
-
-So yea, i dont have a spam following acc yet :>
